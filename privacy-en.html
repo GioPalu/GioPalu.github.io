@@ -31,7 +31,7 @@
   <body>
     <p><a href="privacy.html" lang="it">Versione italiana</a></p>
     <h1>OnTrack privacy policy</h1>
-    <p>Last updated: 27 November 2026</p>
+    <p>Last updated: 28 November 2026</p>
 
     <h2>Who is responsible</h2>
     <p>
@@ -107,7 +107,8 @@
       The data is used only to make the app work: showing the day, sending notifications, calculating statistics and
       making backups. It is not sold, not used for advertising and not shared with third parties. The same applies to
       the data received from Microsoft (Microsoft Graph). The only exception are the usage statistics and crash reports
-      described below, sent to Google Firebase only with the user's permission.
+      described below, sent to Google Firebase only with the user's permission, and the notification delivery services
+      described below.
     </p>
     <p>
       The use and transfer of information received from Google APIs complies with the
@@ -138,6 +139,20 @@
       Calendar or Microsoft are never sent. The advertising identifier is not collected; advertising and Google Signals
       are turned off. This data is used only to understand how to improve the app and Google keeps it for 14 months.
       Turning the switches off stops sending and deletes data not yet sent from the device.
+    </p>
+
+    <h2>Notifications sent by the server</h2>
+    <p>
+      Some notifications are sent by the OnTrack server instead of the phone: on the phone the instant update of the
+      notifications when the calendar changes and the "Your recap is ready" alert, delivered through Google Firebase
+      Cloud Messaging; on the website the event notifications and the same alert, delivered by the browser's
+      notification service (for example Google, Mozilla, Apple, Microsoft). To do this the server keeps the delivery
+      code of the device or browser.
+    </p>
+    <p>
+      The "Your recap is ready" alert only contains the period (for example "the week of November 23–29"), never titles,
+      times or names. Website notifications are encrypted: the browser's service cannot read their content. The recap
+      alert can be turned off in Settings → Notifications → "Recap ready".
     </p>
 
     <h2>Where it is stored</h2>
